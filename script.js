@@ -72,8 +72,9 @@
       other.classList.toggle('active', active);
       other.setAttribute('aria-pressed', String(active));
     });
-    document.querySelector('#flight-total').textContent = sochi ? '15 689 ₽' : '16 819 ₽';
-    document.querySelector('#budget-total').textContent = sochi ? '≈ 53 900–58 900 ₽' : '≈ 55 100–60 100 ₽';
+    document.querySelector('#flight-total').textContent = sochi ? '≈ 21 654 ₽' : '≈ 25 319 ₽';
+    document.querySelector('#budget-total').textContent = sochi ? '≈ 57 200–62 200 ₽' : '≈ 60 900–65 900 ₽';
+    document.querySelector('#rail-note').hidden = !sochi;
   }));
 
   if (window.gsap && window.ScrollTrigger && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
