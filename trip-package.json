@@ -1,0 +1,1682 @@
+{
+  "schemaVersion": "1.0.0",
+  "tripId": "armenia-feb-2027",
+  "slug": "armenia-feb-2027",
+  "status": "draft",
+  "name": "Армения · 12–16 февраля 2027",
+  "summary": "Ереван, Гарни и Арени, концерт Скриптонита. Перелёт из Краснодара и Alba с оплатой на месте. Около 60 200–65 200 ₽ на человека до дополнительных расходов. По курсу ЦБ 19.12.2026 за доллар 83,4458 ₽, за евро 89,3788 ₽, за 100 драмов 23,2731 ₽.",
+  "destination": {
+    "continent": "Asia",
+    "countryCode": "AM",
+    "countryName": "Армения",
+    "region": null,
+    "cities": [
+      "Ереван"
+    ]
+  },
+  "dates": {
+    "kind": "fixed",
+    "startDate": "2027-02-12",
+    "endDate": "2027-02-16",
+    "timezone": "Asia/Yerevan",
+    "durationDays": 5
+  },
+  "travelers": {
+    "adults": 2,
+    "children": 0
+  },
+  "media": {
+    "coverImage": null,
+    "themeAccent": "#e4824d"
+  },
+  "itinerary": [
+    {
+      "id": "day-feb-12",
+      "dayNumber": 1,
+      "date": "2027-02-12",
+      "title": "Каскад до заката",
+      "description": "Если выйдем из отеля после 17:30, начнём с Оперы и ужина. При прилёте через Сочи в 20:40 оставим только заселение и поздний ужин. В обоих случаях перенесём Каскад на субботу после Гарни.",
+      "events": [
+        {
+          "id": "event-arrival",
+          "title": "Прилёт и дорога в Alba",
+          "description": "После рейса 3F3394 оставляем время на границу и багаж. Заезд с 14:00. Попросите завтрак с собой на субботу.",
+          "placeId": "place-alba",
+          "startTime": "13:20",
+          "endTime": "15:30",
+          "durationMinutes": 130,
+          "transportMode": "taxi",
+          "priceIds": [],
+          "sourceIds": [
+            "src-krr",
+            "src-alba"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-cascade",
+          "title": "Каскад и парк скульптур",
+          "description": "Поднимитесь на террасу, пока светло. Арарат виден в ясную погоду. Внутренние эскалаторы работают до 20:00.",
+          "placeId": "place-cascade",
+          "startTime": "15:30",
+          "endTime": "16:45",
+          "durationMinutes": 75,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-tower"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-flatbread",
+          "title": "Жингялов хац",
+          "description": "Горячая лепёшка с зеленью на Теряна, 62.",
+          "placeId": "place-zh",
+          "startTime": "16:45",
+          "endTime": "17:15",
+          "durationMinutes": 30,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-zh"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-opera",
+          "title": "Опера и Лебединое озеро",
+          "description": "Прогулка через площадь Свободы к улице Туманяна.",
+          "placeId": "place-opera",
+          "startTime": "17:15",
+          "endTime": "18:00",
+          "durationMinutes": 45,
+          "transportMode": "walk",
+          "priceIds": [],
+          "sourceIds": [
+            "src-winter"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-lavash",
+          "title": "Ужин в Lavash",
+          "description": "Туманяна, 21. Спросите про сезонную хапаму.",
+          "placeId": "place-hotlav",
+          "startTime": "18:00",
+          "endTime": "19:30",
+          "durationMinutes": 90,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-hotlav"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-square",
+          "title": "Северный проспект и площадь Республики",
+          "description": "Если холодно, оставьте прогулку до воскресенья.",
+          "placeId": "place-republic",
+          "startTime": "19:30",
+          "endTime": "20:30",
+          "durationMinutes": 60,
+          "transportMode": "walk",
+          "priceIds": [],
+          "sourceIds": [
+            "src-winter"
+          ],
+          "externalLinks": []
+        }
+      ]
+    },
+    {
+      "id": "day-feb-13",
+      "dayNumber": 2,
+      "date": "2027-02-13",
+      "title": "Гарни, Гегард и вечер в Ереване",
+      "description": "До выезда в Гарни решите, оставлять ли Арени на 15-е. Если действует бесплатная отмена за 48 часов, её срок истекает 13 февраля в 10:00 по Еревану. Сверьте с заказом. Запасной тур Hyur в 10:00 на 5–6 часов за 31 $ на одного, в смету не включён.",
+      "events": [
+        {
+          "id": "event-early",
+          "title": "Завтрак с собой",
+          "description": "Буфет Alba открывается в 08:30. Возьмите заранее приготовленный перекус.",
+          "placeId": "place-alba",
+          "startTime": "08:00",
+          "endTime": null,
+          "durationMinutes": null,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-alba"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-garni",
+          "title": "Гарни, Симфония камней и Гегард",
+          "description": "Сбор на проспекте Саят-Новы. По пути — арка Чаренца. Вход в ущелье зависит от состояния дороги.",
+          "placeId": "place-meet-garni",
+          "startTime": "09:00",
+          "endTime": "15:00",
+          "durationMinutes": 360,
+          "transportMode": "bus",
+          "priceIds": [
+            "cost-garni",
+            "cost-temple",
+            "cost-stones"
+          ],
+          "sourceIds": [
+            "src-garni",
+            "src-garfee"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-manuscripts",
+          "title": "Матенадаран по желанию",
+          "description": "Вход 2 000 AMD, музей открыт до 17:50. В воскресенье и понедельник закрыт. Если вчера пропустили Каскад, поезжайте туда вместо музея.",
+          "placeId": "place-matenadaran",
+          "startTime": "15:30",
+          "endTime": "16:40",
+          "durationMinutes": 70,
+          "transportMode": null,
+          "priceIds": [
+            "cost-museum-m"
+          ],
+          "sourceIds": [
+            "src-manuscripts",
+            "src-tower"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-trndez",
+          "title": "Трндез, если подтвердится программа",
+          "description": "У церквей зажигают костры. В 2026 году праздник проходил у собора Григория Просветителя. На 2027 год место и время уточняются. При раннем начале пропустите музей.",
+          "placeId": null,
+          "startTime": null,
+          "endTime": null,
+          "durationMinutes": null,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-ter",
+            "src-ter2"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-anteb",
+          "title": "Ужин в Anteb",
+          "description": "Езника Кохбаци, 30. Попробуйте манты в бульоне. Для вечера с музыкой проверьте программу Tavern Yerevan на Теряна, 91.",
+          "placeId": "place-anteb",
+          "startTime": "19:30",
+          "endTime": "21:00",
+          "durationMinutes": 90,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-anteb",
+            "src-tavern"
+          ],
+          "externalLinks": []
+        }
+      ]
+    },
+    {
+      "id": "day-feb-14",
+      "dayNumber": 3,
+      "date": "2027-02-14",
+      "title": "Ереван и концерт Скриптонита",
+      "description": "Заранее закажите стол в Gata Tavern на двоих и проверьте время открытия дверей в СКК. После концерта лучше иметь готовый перекус в отеле.",
+      "events": [
+        {
+          "id": "event-breakfast",
+          "title": "Завтрак в Alba",
+          "description": "Перед выходом проверьте погоду.",
+          "placeId": "place-alba",
+          "startTime": "08:30",
+          "endTime": "09:15",
+          "durationMinutes": 45,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-alba"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-blue",
+          "title": "Голубая мечеть или Конд",
+          "description": "Осмотрите мечеть снаружи. В сухую погоду вместо неё можно пройтись по старым переулкам Конда.",
+          "placeId": "place-blue",
+          "startTime": "09:30",
+          "endTime": "10:30",
+          "durationMinutes": 60,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-winter",
+            "src-kond"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-sunlight",
+          "title": "Площадь Республики",
+          "description": "Посмотрите на здания из розового туфа при дневном свете.",
+          "placeId": "place-republic",
+          "startTime": "10:30",
+          "endTime": "11:00",
+          "durationMinutes": 30,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-winter"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-history",
+          "title": "Музей истории Армении",
+          "description": "Постоянная экспозиция — 2 500 AMD. В воскресенье вход до 16:15, закрытие в 17:00.",
+          "placeId": "place-museum",
+          "startTime": "11:00",
+          "endTime": "12:30",
+          "durationMinutes": 90,
+          "transportMode": null,
+          "priceIds": [
+            "cost-museum-h"
+          ],
+          "sourceIds": [
+            "src-museum"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-vernissage",
+          "title": "Вернисаж",
+          "description": "Рынок работает с 10:00 до 18:00. Зимой открыты не все ряды.",
+          "placeId": "place-vernissage",
+          "startTime": "12:40",
+          "endTime": "13:40",
+          "durationMinutes": 60,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-museum2"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-gata",
+          "title": "Обед в Gata Tavern",
+          "description": "Туманяна, 22. Спас и шашлык из шейки — 7 300 AMD. Гата, напитки и обслуживание отдельно.",
+          "placeId": "place-gatarest",
+          "startTime": "14:00",
+          "endTime": "15:15",
+          "durationMinutes": 75,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-gatarest"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-courts",
+          "title": "Абовяна и площадь Азнавура",
+          "description": "Если задержались за обедом, отправляйтесь сразу в отель.",
+          "placeId": "place-aznavour",
+          "startTime": "15:15",
+          "endTime": "16:00",
+          "durationMinutes": 45,
+          "transportMode": "walk",
+          "priceIds": [],
+          "sourceIds": [
+            "src-winter"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-rest",
+          "title": "Возвращение в Alba и отдых",
+          "description": "Подготовьте билеты и вещи на вечер.",
+          "placeId": "place-alba",
+          "startTime": "16:00",
+          "endTime": "18:00",
+          "durationMinutes": 120,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-alba"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-transfer",
+          "title": "Такси к концертному комплексу",
+          "description": "Планируем приехать к 18:45–19:00 с запасом на очередь.",
+          "placeId": "place-arena",
+          "startTime": "18:00",
+          "endTime": "19:00",
+          "durationMinutes": 60,
+          "transportMode": "taxi",
+          "priceIds": [],
+          "sourceIds": [
+            "src-show"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-concert",
+          "title": "Скриптонит в СКК им. Карена Демирчяна",
+          "description": "От 20 000 AMD по афише. Стоимость и наличие двух мест на танцполе нужно подтвердить.",
+          "placeId": "place-arena",
+          "startTime": "20:00",
+          "endTime": null,
+          "durationMinutes": null,
+          "transportMode": null,
+          "priceIds": [
+            "cost-concert"
+          ],
+          "sourceIds": [
+            "src-show"
+          ],
+          "externalLinks": []
+        }
+      ]
+    },
+    {
+      "id": "day-feb-15",
+      "dayNumber": 4,
+      "date": "2027-02-15",
+      "title": "Хор Вирап, Нораванк и Арени",
+      "description": "Если после концерта хочется выспаться, выберите день в городе заранее. В понедельник бесплатная отмена тура может быть уже недоступна. Запасной маршрут по городу. 10:30 — рынок ГУМ · 11:45 — собор Григория Просветителя · 13:00 — обед · 14:30 — Конд · 16:00 — улица Сарьяна и In Vino · 17:00 — Каскад перед закатом · 18:30 — ужин · 20:30 — отель. При гололёде пропустите Конд. Оба музея из плана закрыты. Ещё один вариант — Севан и Цахкадзор с Hyur, 10:00 на 7–8 часов. В смету этот тур не входит.",
+      "events": [
+        {
+          "id": "event-breakfast-mon",
+          "title": "Завтрак в Alba",
+          "description": "До выезда подтвердите у гида точное место сбора.",
+          "placeId": "place-alba",
+          "startTime": "08:30",
+          "endTime": "09:00",
+          "durationMinutes": 30,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-alba"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-areni",
+          "title": "Выезд на юг с проспекта Маштоца",
+          "description": "Хор Вирап, красные скалы Нораванка, пещера Арени-1 и дегустация. Обед оплачивается отдельно.",
+          "placeId": "place-meet-areni",
+          "startTime": "10:00",
+          "endTime": "19:00",
+          "durationMinutes": 540,
+          "transportMode": "car",
+          "priceIds": [
+            "cost-areni",
+            "cost-cave"
+          ],
+          "sourceIds": [
+            "src-areni"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-sherep",
+          "title": "Ужин в Sherep, если успеваем",
+          "description": "Царя Папа, 1 (бывшая Амиряна). Если задержитесь, возьмите ужин с собой.",
+          "placeId": "place-sherep",
+          "startTime": "19:30",
+          "endTime": null,
+          "durationMinutes": null,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-sherep"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-packing",
+          "title": "Сборы и ранний сон",
+          "description": "Проверьте посадочные талоны, закажите такси и предупредите стойку о раннем выезде. Постарайтесь лечь к 22:00.",
+          "placeId": "place-alba",
+          "startTime": "21:00",
+          "endTime": null,
+          "durationMinutes": null,
+          "transportMode": null,
+          "priceIds": [],
+          "sourceIds": [
+            "src-alba"
+          ],
+          "externalLinks": []
+        }
+      ]
+    },
+    {
+      "id": "day-feb-16",
+      "dayNumber": 5,
+      "date": "2027-02-16",
+      "title": "Обратно в Краснодар",
+      "description": "Альтернатива через Сочи — завтрак и прогулка до 12:00, вылет 17:20. После прилёта в 17:30 до поезда с вокзала Адлера в 19:38 остаётся 2 ч 08 мин. В Краснодаре 17 февраля в 00:31.",
+      "events": [
+        {
+          "id": "event-airport",
+          "title": "Такси в Звартноц",
+          "description": "Ориентир до проверки билета — быть в аэропорту в 04:50. В одной из версий расписания вылет в 07:50.",
+          "placeId": "place-airport",
+          "startTime": "04:00",
+          "endTime": null,
+          "durationMinutes": null,
+          "transportMode": "taxi",
+          "priceIds": [],
+          "sourceIds": [
+            "src-krr",
+            "src-gh"
+          ],
+          "externalLinks": []
+        },
+        {
+          "id": "event-return",
+          "title": "Прямой рейс 3F3393",
+          "description": "По выдаче Trip.com прилёт в Краснодар в 09:25 по Москве. В Ереване на час больше.",
+          "placeId": "place-airport",
+          "startTime": "08:40",
+          "endTime": null,
+          "durationMinutes": null,
+          "transportMode": "plane",
+          "priceIds": [],
+          "sourceIds": [
+            "src-krr"
+          ],
+          "externalLinks": []
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "place-alba",
+      "name": "Alba Hotel Yerevan",
+      "category": "hotel",
+      "address": "1-й переулок Прошяна, 32",
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-alba"
+      ]
+    },
+    {
+      "id": "place-hayq",
+      "name": "HAYQ Boutique Hotel",
+      "category": "hotel",
+      "address": "Хоренаци, 96/12",
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-hayq",
+        "src-th"
+      ]
+    },
+    {
+      "id": "place-airport",
+      "name": "Звартноц",
+      "category": "transport",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-krr",
+        "src-sochi"
+      ]
+    },
+    {
+      "id": "place-cascade",
+      "name": "Каскад",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-tower"
+      ]
+    },
+    {
+      "id": "place-opera",
+      "name": "Оперный театр",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-winter"
+      ]
+    },
+    {
+      "id": "place-lake",
+      "name": "Лебединое озеро",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-winter"
+      ]
+    },
+    {
+      "id": "place-republic",
+      "name": "Площадь Республики",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-winter"
+      ]
+    },
+    {
+      "id": "place-north",
+      "name": "Северный проспект",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-winter"
+      ]
+    },
+    {
+      "id": "place-meet-garni",
+      "name": "Проспект Саят-Новы",
+      "category": "transport",
+      "address": null,
+      "description": "Район сбора. Точную точку сообщает гид.",
+      "location": null,
+      "sourceIds": [
+        "src-garni"
+      ]
+    },
+    {
+      "id": "place-meet-areni",
+      "name": "Проспект Маштоца",
+      "category": "transport",
+      "address": null,
+      "description": "Район сбора. Точную точку сообщает гид.",
+      "location": null,
+      "sourceIds": [
+        "src-areni"
+      ]
+    },
+    {
+      "id": "place-garni",
+      "name": "Храм Гарни",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-garni",
+        "src-garfee"
+      ]
+    },
+    {
+      "id": "place-arch",
+      "name": "Арка Чаренца",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-garni"
+      ]
+    },
+    {
+      "id": "place-geghard",
+      "name": "Гегард",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-garni"
+      ]
+    },
+    {
+      "id": "place-stones",
+      "name": "Симфония камней",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-garni"
+      ]
+    },
+    {
+      "id": "place-matenadaran",
+      "name": "Матенадаран",
+      "category": "museum",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-manuscripts"
+      ]
+    },
+    {
+      "id": "place-cathedral",
+      "name": "Собор Григория Просветителя",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-ter2"
+      ]
+    },
+    {
+      "id": "place-abovyan",
+      "name": "Улица Абовяна",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-winter"
+      ]
+    },
+    {
+      "id": "place-aznavour",
+      "name": "Площадь Азнавура",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-winter"
+      ]
+    },
+    {
+      "id": "place-blue",
+      "name": "Голубая мечеть",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-winter"
+      ]
+    },
+    {
+      "id": "place-kond",
+      "name": "Конд",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-kond"
+      ]
+    },
+    {
+      "id": "place-museum",
+      "name": "Музей истории Армении",
+      "category": "museum",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-museum"
+      ]
+    },
+    {
+      "id": "place-vernissage",
+      "name": "Вернисаж",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-museum2"
+      ]
+    },
+    {
+      "id": "place-arena",
+      "name": "СКК им. Карена Демирчяна",
+      "category": "concert",
+      "address": "Парк Цицернакаберд, 1",
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-show"
+      ]
+    },
+    {
+      "id": "place-khor",
+      "name": "Хор Вирап",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-areni"
+      ]
+    },
+    {
+      "id": "place-noravank",
+      "name": "Нораванк",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-areni"
+      ]
+    },
+    {
+      "id": "place-areni",
+      "name": "Пещера Арени-1",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-areni"
+      ]
+    },
+    {
+      "id": "place-saryan",
+      "name": "Улица Сарьяна",
+      "category": "landmark",
+      "address": null,
+      "description": null,
+      "location": null,
+      "sourceIds": [
+        "src-inf"
+      ]
+    },
+    {
+      "id": "place-zh",
+      "name": "Жингялов хац",
+      "category": "restaurant",
+      "address": "Теряна, 62",
+      "description": "Горячая лепёшка с зеленью по пути от Каскада к Опере. 12 ФЕВ · ПО ПУТИ",
+      "location": null,
+      "sourceIds": [
+        "src-zh"
+      ]
+    },
+    {
+      "id": "place-hotlav",
+      "name": "Lavash",
+      "category": "restaurant",
+      "address": "Туманяна, 21",
+      "description": "Закажите толму и свежий лаваш. Спросите, есть ли хапама — тыква с рисом и сухофруктами. 08:30–00:00",
+      "location": null,
+      "sourceIds": [
+        "src-hotlav"
+      ]
+    },
+    {
+      "id": "place-anteb",
+      "name": "Anteb",
+      "category": "restaurant",
+      "address": "Езника Кохбаци, 30",
+      "description": "Попробуйте манты в бульоне, лахмаджо и хумус. 13 ФЕВ · УЖИН",
+      "location": null,
+      "sourceIds": [
+        "src-anteb"
+      ]
+    },
+    {
+      "id": "place-gatarest",
+      "name": "Gata Tavern",
+      "category": "restaurant",
+      "address": "Туманяна, 22",
+      "description": "Спас и шашлык из шейки — 7 300 AMD без напитков и обслуживания. Гату можно разделить на двоих. 10:00–00:00",
+      "location": null,
+      "sourceIds": [
+        "src-gatarest"
+      ]
+    },
+    {
+      "id": "place-sherep",
+      "name": "Sherep",
+      "category": "restaurant",
+      "address": "Царя Папа, 1 (бывшая Амиряна)",
+      "description": "Для последнего вечера, если вернётесь вовремя. Попробуйте хоровац. 09:30–00:00",
+      "location": null,
+      "sourceIds": [
+        "src-sherep"
+      ]
+    },
+    {
+      "id": "place-gum",
+      "name": "Рынок ГУМ",
+      "category": "other",
+      "address": "Хоренаци, 35",
+      "description": "Сыры, специи, сухофрукты и сладости. Удобно совместить с посещением собора. ЕСЛИ 15-ГО ОСТАЁМСЯ В ГОРОДЕ",
+      "location": null,
+      "sourceIds": [
+        "src-gum"
+      ]
+    },
+    {
+      "id": "place-inf",
+      "name": "In Vino",
+      "category": "restaurant",
+      "address": "Сарьяна, 6",
+      "description": "Попробуйте вино из сорта Арени с местными сырами. ПРОГУЛКА ПО САРЬЯНА",
+      "location": null,
+      "sourceIds": [
+        "src-inf"
+      ]
+    },
+    {
+      "id": "place-wr",
+      "name": "Wine Republic",
+      "category": "restaurant",
+      "address": "Таманяна, 2",
+      "description": "Бокал армянского вина после прогулки. Альтернатива In Vino. 12:00–00:00",
+      "location": null,
+      "sourceIds": [
+        "src-wr"
+      ]
+    },
+    {
+      "id": "place-tavern",
+      "name": "Tavern Yerevan",
+      "category": "restaurant",
+      "address": "Теряна, 91",
+      "description": "Армянская кухня и живая музыка. Уточните программу на вечер. 10:00–00:00",
+      "location": null,
+      "sourceIds": [
+        "src-tavern"
+      ]
+    },
+    {
+      "id": "place-gp",
+      "name": "Greenpoint",
+      "category": "restaurant",
+      "address": "Анрапетутян, 62",
+      "description": "Бейгл и кофе перед поздним рейсом через Сочи. Завтрак в Alba уже включён. БУДНИ 08:30–22:00 · ВЫХОДНЫЕ С 09:30",
+      "location": null,
+      "sourceIds": [
+        "src-gp"
+      ]
+    },
+    {
+      "id": "place-dolmama",
+      "name": "Dolmama",
+      "category": "restaurant",
+      "address": "Пушкина, 10",
+      "description": "Авторская долма. Посмотрите цены в меню перед заказом. 11:00–23:30",
+      "location": null,
+      "sourceIds": [
+        "src-dolmama"
+      ]
+    },
+    {
+      "id": "place-sha",
+      "name": "Tumanyan Shaurma",
+      "category": "restaurant",
+      "address": "Туманяна, 32/36",
+      "description": "Если проголодались после концерта. Проще заранее оставить перекус в отеле. КРУГЛОСУТОЧНО",
+      "location": null,
+      "sourceIds": [
+        "src-sha"
+      ]
+    }
+  ],
+  "transportOptions": [
+    {
+      "id": "route-krr",
+      "label": "Прямой рейс из Краснодара",
+      "description": "Основной вариант FLYONE Armenia. В прежней выдаче Яндекса были 11:00–13:30 туда и 07:50–08:20 обратно. Сверить с билетом.",
+      "legs": [
+        {
+          "id": "leg-3f3394",
+          "mode": "plane",
+          "from": "Краснодар",
+          "to": "Ереван, Звартноц",
+          "date": "2027-02-12",
+          "departTime": "10:40",
+          "arriveTime": "13:20",
+          "arriveDate": "2027-02-12",
+          "sourceIds": [
+            "src-krr"
+          ],
+          "priceIds": [],
+          "notes": "3F3394 · местное время"
+        },
+        {
+          "id": "leg-3f3393",
+          "mode": "plane",
+          "from": "Ереван, Звартноц",
+          "to": "Краснодар",
+          "date": "2027-02-16",
+          "departTime": "08:40",
+          "arriveTime": "09:25",
+          "arriveDate": "2027-02-16",
+          "sourceIds": [
+            "src-krr"
+          ],
+          "priceIds": [],
+          "notes": "3F3393 · местное время"
+        }
+      ],
+      "priceIds": [
+        "cost-krr"
+      ],
+      "sourceIds": [
+        "src-krr",
+        "src-gh"
+      ]
+    },
+    {
+      "id": "route-sochi",
+      "label": "Через Сочи",
+      "description": "Поздний прилёт и свободное утро 16-го. Отдельно оплатить поезда и переезд в Адлер. Между посадкой и поездом 2 ч 08 мин.",
+      "legs": [
+        {
+          "id": "leg-829c",
+          "mode": "train",
+          "from": "Краснодар",
+          "to": "Аэропорт Сочи",
+          "date": "2027-02-12",
+          "departTime": "08:10",
+          "arriveTime": "13:32",
+          "arriveDate": "2027-02-12",
+          "sourceIds": [
+            "src-outtrain"
+          ],
+          "priceIds": [],
+          "notes": "829C · местное время"
+        },
+        {
+          "id": "leg-3f3350",
+          "mode": "plane",
+          "from": "Аэропорт Сочи",
+          "to": "Ереван, Звартноц",
+          "date": "2027-02-12",
+          "departTime": "18:30",
+          "arriveTime": "20:40",
+          "arriveDate": "2027-02-12",
+          "sourceIds": [
+            "src-sochi"
+          ],
+          "priceIds": [],
+          "notes": "3F3350 · местное время"
+        },
+        {
+          "id": "leg-3f3349",
+          "mode": "plane",
+          "from": "Ереван, Звартноц",
+          "to": "Аэропорт Сочи",
+          "date": "2027-02-16",
+          "departTime": "17:20",
+          "arriveTime": "17:30",
+          "arriveDate": "2027-02-16",
+          "sourceIds": [
+            "src-sochi"
+          ],
+          "priceIds": [],
+          "notes": "3F3349 · местное время"
+        },
+        {
+          "id": "leg-822c",
+          "mode": "train",
+          "from": "Адлер",
+          "to": "Краснодар",
+          "date": "2027-02-16",
+          "departTime": "19:38",
+          "arriveTime": "00:31",
+          "arriveDate": "2027-02-17",
+          "sourceIds": [
+            "src-backtrain"
+          ],
+          "priceIds": [],
+          "notes": "822C · местное время"
+        }
+      ],
+      "priceIds": [
+        "cost-sochi"
+      ],
+      "sourceIds": [
+        "src-sochi",
+        "src-outtrain",
+        "src-backtrain"
+      ]
+    }
+  ],
+  "accommodationOptions": [
+    {
+      "id": "stay-hotel",
+      "name": "Alba · оплата в отеле",
+      "placeId": "place-alba",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-16",
+      "description": "Стандартный номер 25 м², одна кровать king-size, своя ванная комната. Завтраки 08:30–10:30, налоги и сборы включены. Отмена до 18:00 11 февраля, часовой пояс уточнить. Заезд с 14:00, выезд до 12:00.",
+      "priceIds": [
+        "cost-stay"
+      ],
+      "sourceIds": [
+        "src-alba"
+      ]
+    },
+    {
+      "id": "stay-online",
+      "name": "Alba · предоплата",
+      "placeId": "place-alba",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-16",
+      "description": "Стандартный номер 25 м², одна кровать king-size, своя ванная комната. Завтраки 08:30–10:30, налоги и сборы включены. Отмена до 18:00 11 февраля, часовой пояс уточнить. Заезд с 14:00, выезд до 12:00.",
+      "priceIds": [
+        "cost-prepay"
+      ],
+      "sourceIds": [
+        "src-alba"
+      ]
+    },
+    {
+      "id": "stay-hayq",
+      "name": "HAYQ · запасной вариант",
+      "placeId": "place-hayq",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-16",
+      "description": "На 19 декабря на Островке не было номеров на четыре ночи, Trip.com временно не принимал заказы. Рассмотреть при цене до 17 000 ₽ за двоих с сопоставимыми условиями. Проверить отопление и завтрак.",
+      "priceIds": [],
+      "sourceIds": [
+        "src-hayq",
+        "src-th"
+      ]
+    }
+  ],
+  "priceRecords": [
+    {
+      "id": "cost-krr",
+      "amount": 293,
+      "currency": "USD",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": true,
+      "sourceIds": [
+        "src-krr"
+      ],
+      "notes": "Туда и обратно, багаж уточнить."
+    },
+    {
+      "id": "cost-sochi",
+      "amount": 249,
+      "currency": "USD",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": true,
+      "sourceIds": [
+        "src-sochi"
+      ],
+      "notes": "Перелёты туда и обратно, поезда отдельно."
+    },
+    {
+      "id": "cost-stay",
+      "amount": 17289,
+      "currency": "RUB",
+      "basis": "total",
+      "recordedAt": "2026-12-19",
+      "isEstimate": false,
+      "sourceIds": [
+        "src-alba"
+      ],
+      "notes": "Четыре ночи на двоих, оплата в отеле."
+    },
+    {
+      "id": "cost-prepay",
+      "amount": 17039,
+      "currency": "RUB",
+      "basis": "total",
+      "recordedAt": "2026-12-19",
+      "isEstimate": false,
+      "sourceIds": [
+        "src-alba"
+      ],
+      "notes": "Вместо оплаты на месте. Четыре ночи на двоих."
+    },
+    {
+      "id": "cost-concert",
+      "amount": 20000,
+      "currency": "AMD",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": true,
+      "sourceIds": [
+        "src-show"
+      ],
+      "notes": "Минимум по афише. Танцпол не подтверждён."
+    },
+    {
+      "id": "cost-garni",
+      "amount": 23,
+      "currency": "EUR",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": false,
+      "sourceIds": [
+        "src-garni"
+      ],
+      "notes": "До 40 участников, аванс 38%."
+    },
+    {
+      "id": "cost-temple",
+      "amount": 1500,
+      "currency": "AMD",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": false,
+      "sourceIds": [
+        "src-garfee"
+      ],
+      "notes": "Храм Гарни."
+    },
+    {
+      "id": "cost-stones",
+      "amount": 300,
+      "currency": "AMD",
+      "basis": "per_person",
+      "recordedAt": "2026-12-18",
+      "isEstimate": false,
+      "sourceIds": [
+        "src-gh",
+        "src-garni"
+      ],
+      "notes": "Доступ в ущелье зависит от погоды."
+    },
+    {
+      "id": "cost-areni",
+      "amount": 53,
+      "currency": "EUR",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": false,
+      "sourceIds": [
+        "src-areni"
+      ],
+      "notes": "До 6 человек, аванс 28%."
+    },
+    {
+      "id": "cost-cave",
+      "amount": 1000,
+      "currency": "AMD",
+      "basis": "per_person",
+      "recordedAt": "2026-12-18",
+      "isEstimate": false,
+      "sourceIds": [
+        "src-gh",
+        "src-areni"
+      ],
+      "notes": "Пещера Арени-1."
+    },
+    {
+      "id": "cost-museum-m",
+      "amount": 2000,
+      "currency": "AMD",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": false,
+      "sourceIds": [
+        "src-manuscripts"
+      ],
+      "notes": "Матенадаран. Входит в лимит на город."
+    },
+    {
+      "id": "cost-museum-h",
+      "amount": 2500,
+      "currency": "AMD",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": false,
+      "sourceIds": [
+        "src-museum"
+      ],
+      "notes": "Музей истории. Входит в лимит на город."
+    },
+    {
+      "id": "cost-min",
+      "amount": 15000,
+      "currency": "RUB",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": true,
+      "sourceIds": [
+        "src-gh"
+      ],
+      "notes": "Нижняя граница на еду, музеи и транспорт за поездку. Не складывать с верхней."
+    },
+    {
+      "id": "cost-max",
+      "amount": 20000,
+      "currency": "RUB",
+      "basis": "per_person",
+      "recordedAt": "2026-12-19",
+      "isEstimate": true,
+      "sourceIds": [
+        "src-gh"
+      ],
+      "notes": "Верхняя граница на еду, музеи и транспорт, включая обеды на выездах."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-gh",
+      "title": "План от 18 декабря",
+      "url": "https://github.com/foksuc/Armenia/blob/19b42b8c451a64f876c797219c50a5f1ec9b5a96/index.html",
+      "checkedAt": "2026-12-19",
+      "type": "other",
+      "notes": "Версия до правок. Расчёт времени — план, а не гарантия."
+    },
+    {
+      "id": "src-krr",
+      "title": "Trip.com · Краснодар",
+      "url": "https://ru.trip.com/flights/showfarefirst?dcity=KRR&acity=EVN&ddate=2027-02-12&class=Y&triptype=RT&quantity=2&childqty=0&babyqty=0&topflightno=3F3394,3F3393&rdate=2027-02-16&sort=price&locale=ru-RU&curr=RUB",
+      "checkedAt": "2026-12-19",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-sochi",
+      "title": "Trip.com · Сочи",
+      "url": "https://ru.trip.com/flights/showfarefirst?dcity=AER&acity=EVN&ddate=2027-02-12&class=Y&triptype=RT&quantity=2&childqty=0&babyqty=0&topflightno=3F3350,3F3349&rdate=2027-02-16&sort=price&locale=ru-RU&curr=RUB",
+      "checkedAt": "2026-12-19",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-outtrain",
+      "title": "Поезд 829С",
+      "url": "https://rasp.yandex.ru/search/?fromId=c35&fromName=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80&highSpeedTrain%5B0%5D=252&toId=s9882415&toName=%D0%90%D1%8D%D1%80%D0%BE%D0%BF%D0%BE%D1%80%D1%82+%D0%A1%D0%BE%D1%87%D0%B8&when=12+%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
+      "checkedAt": "2026-12-18",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-backtrain",
+      "title": "Поезд 822С",
+      "url": "https://rasp.yandex.ru/search/?fromId=c85275&fromName=%D0%90%D0%B4%D0%BB%D0%B5%D1%80&toId=s9613602&toName=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80-1&when=16+%D1%84%D0%B5%D0%B2%D1%80%D0%B0%D0%BB%D1%8F",
+      "checkedAt": "2026-12-18",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-alba",
+      "title": "Alba · Trip.com",
+      "url": "https://ru.trip.com/hotels/yerevan-hotel-detail-24139826/alba-hotel-yerevan/?checkIn=2027-02-12&checkOut=2027-02-16&adult=2&crn=1&locale=ru-RU&curr=RUB",
+      "checkedAt": "2026-12-19",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-hayq",
+      "title": "HAYQ · Островок",
+      "url": "https://ostrovok.ru/hotel/armenia/yerevan/mid11340482/hayq_boutique_hotel/?dates=12.02.2027-16.02.2027&guests=2",
+      "checkedAt": "2026-12-19",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-th",
+      "title": "HAYQ · Trip.com",
+      "url": "https://ru.trip.com/hotels/yerevan-hotel-detail-122076827/hayq-boutique-hotel/?checkIn=2027-02-12&checkOut=2027-02-16&adult=2&crn=1&locale=ru-RU&curr=RUB",
+      "checkedAt": "2026-12-19",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-garni",
+      "title": "Tripster · Гарни",
+      "url": "https://experience.tripster.ru/experience/91773/",
+      "checkedAt": "2026-12-19",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-areni",
+      "title": "Tripster · Арени",
+      "url": "https://experience.tripster.ru/experience/50490/",
+      "checkedAt": "2026-12-19",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-show",
+      "title": "Ticketon · Скриптонит",
+      "url": "https://ticketon.am/ru/event/skryptonite-live-in-yerevan?id_ses=19747",
+      "checkedAt": "2026-12-19",
+      "type": "aggregator",
+      "notes": null
+    },
+    {
+      "id": "src-tower",
+      "title": "Центр Гафесчяна",
+      "url": "https://cmf.am/index.php/en/visit-cca",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-museum",
+      "title": "Музей истории Армении",
+      "url": "https://historymuseum.am/en/hours-and-admission/",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-museum2",
+      "title": "Вернисаж",
+      "url": "https://visityerevan.am/places/details/325/en/",
+      "checkedAt": "2026-12-19",
+      "type": "guide",
+      "notes": null
+    },
+    {
+      "id": "src-manuscripts",
+      "title": "Матенадаран",
+      "url": "https://matenadaran.am/ru/%D0%BC%D0%B0%D1%82%D0%B5%D0%BD%D0%B0%D0%B4%D0%B0%D1%80%D0%B0%D0%BD/%D0%BC%D1%83%D0%B7%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81-%D0%BC%D0%B0%D1%82%D0%B5%D0%BD%D0%B0%D0%B4%D0%B0%D1%80%D0%B0%D0%BD%D0%B0/%D1%81%D1%82%D0%BE%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D1%8C-%D0%B1%D0%B8%D0%BB%D0%B5%D1%82%D0%BE%D0%B2/",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-sun",
+      "title": "Световой день в Ереване",
+      "url": "https://web-calendar.org/en/world/asia/armenia/yerevan?menu=sun&month=2&year=2027",
+      "checkedAt": "2026-12-19",
+      "type": "guide",
+      "notes": null
+    },
+    {
+      "id": "src-weather",
+      "title": "Климат Еревана · ВМО",
+      "url": "https://worldweather.wmo.int/en/city.html?cityId=66",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-ter",
+      "title": "Armenia Travel · Трндез",
+      "url": "https://armenia.travel/events/trndez/",
+      "checkedAt": "2026-12-19",
+      "type": "guide",
+      "notes": "Традиция. Программа 2027 года пока неизвестна."
+    },
+    {
+      "id": "src-ter2",
+      "title": "Трндез в 2026 году",
+      "url": "https://am.sputniknews.ru/20260213/98793132.html",
+      "checkedAt": "2026-12-19",
+      "type": "guide",
+      "notes": "Место праздника в 2026 году."
+    },
+    {
+      "id": "src-kond",
+      "title": "Armenia Travel · Конд",
+      "url": "https://armenia.travel/articles/getting-to-know-kond/",
+      "checkedAt": "2026-12-19",
+      "type": "guide",
+      "notes": null
+    },
+    {
+      "id": "src-winter",
+      "title": "Armenia Travel · Ереван",
+      "url": "https://armenia.travel/articles/yerevan-locals-guide-to-armenias-capital/",
+      "checkedAt": "2026-12-19",
+      "type": "guide",
+      "notes": null
+    },
+    {
+      "id": "src-cbr",
+      "title": "Курсы ЦБ РФ на 19 декабря",
+      "url": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=19.12.2026",
+      "checkedAt": "2026-12-19",
+      "type": "government",
+      "notes": null
+    },
+    {
+      "id": "src-bag2",
+      "title": "FLYONE · багаж",
+      "url": "https://flyone.eu/en/Before-flights/Baggage",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-flrule",
+      "title": "FLYONE · регистрация",
+      "url": "https://flyone.eu/ru/Before-flights/Check-in",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-garfee",
+      "title": "Гарни · вход",
+      "url": "https://garni.mus.am/en/",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-hy13",
+      "title": "Hyur · альтернативный выезд 13 февраля",
+      "url": "https://hyurservice.com/ru/group-tours-armenia?attraction=97&page=2",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-hysp",
+      "title": "Hyur · Севан и Цахкадзор",
+      "url": "https://hyurservice.com/ru/options/group-tours-tsaghkadzor?page=2",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-menu",
+      "title": "Gata · супы",
+      "url": "https://gatapandok.am/en/main-menu/hot-dishes/soups/",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-zh",
+      "title": "Жингялов хац",
+      "url": "https://www.visityerevan.am/restaurants/details/196/en/",
+      "checkedAt": "2026-12-19",
+      "type": "guide",
+      "notes": null
+    },
+    {
+      "id": "src-hotlav",
+      "title": "Lavash",
+      "url": "https://www.yeremyanprojects.com/en/restaurants/lavash",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-anteb",
+      "title": "Anteb",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d3469343-Reviews-Anteb-Yerevan.html",
+      "checkedAt": "2026-12-19",
+      "type": "review",
+      "notes": null
+    },
+    {
+      "id": "src-sherep",
+      "title": "Sherep",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g293932-d13157535-Reviews-Sherep_Restaurant-Yerevan.html",
+      "checkedAt": "2026-12-19",
+      "type": "review",
+      "notes": null
+    },
+    {
+      "id": "src-inf",
+      "title": "In Vino",
+      "url": "https://wte.am/places/invino/",
+      "checkedAt": "2026-12-19",
+      "type": "guide",
+      "notes": null
+    },
+    {
+      "id": "src-gatarest",
+      "title": "Gata Tavern",
+      "url": "https://gatapandok.am/en/contacts/",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-tavern",
+      "title": "Tavern Yerevan",
+      "url": "https://www.pages.am/en/pages/tavern-yerevan/",
+      "checkedAt": "2026-12-18",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-gp",
+      "title": "Greenpoint",
+      "url": "https://greenpoint.cafe/",
+      "checkedAt": "2026-12-18",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-wr",
+      "title": "Wine Republic",
+      "url": "https://www.pages.am/en/pages/wine-republic/",
+      "checkedAt": "2026-12-18",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-sha",
+      "title": "Tumanyan Shaurma",
+      "url": "https://www.pages.am/en/pages/tumanyan-shaurma-fast-food-restaurants-armenia/",
+      "checkedAt": "2026-12-18",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-dolmama",
+      "title": "Dolmama",
+      "url": "https://dolmama.am/",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    },
+    {
+      "id": "src-gum",
+      "title": "Рынок ГУМ",
+      "url": "https://www.visityerevan.am/places/details/409/en/",
+      "checkedAt": "2026-12-19",
+      "type": "guide",
+      "notes": null
+    },
+    {
+      "id": "src-dr",
+      "title": "МИД РФ · въезд",
+      "url": "https://www.kdmid.ru/docs/armenia/information-about-the-country/",
+      "checkedAt": "2026-12-19",
+      "type": "government",
+      "notes": null
+    },
+    {
+      "id": "src-mir",
+      "title": "ВТБ Армения · карты «Мир»",
+      "url": "https://vtb.am/ru/card/cash-out-mir-arca",
+      "checkedAt": "2026-12-19",
+      "type": "operator",
+      "notes": null
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "q-flight",
+      "severity": "blocking",
+      "question": "Сверить время вылета и прилёта, провоз багажа и итоговую стоимость на двоих.",
+      "relatedIds": [
+        "route-krr",
+        "route-sochi"
+      ]
+    },
+    {
+      "id": "q-concert",
+      "severity": "blocking",
+      "question": "Каковы цена и наличие двух мест в нужной зоне, когда начинается вход?",
+      "relatedIds": [
+        "event-concert"
+      ]
+    },
+    {
+      "id": "q-ter",
+      "severity": "warning",
+      "question": "Где и во сколько будет Трндез 13 февраля 2027 года? До подтверждения это вариант.",
+      "relatedIds": [
+        "event-trndez"
+      ]
+    },
+    {
+      "id": "q-guides",
+      "severity": "warning",
+      "question": "Подтвердить места, точки сбора, состав групп, способ передачи копий документов, оплату остатка, дороги и дедлайн отмены.",
+      "relatedIds": [
+        "event-garni",
+        "event-areni"
+      ]
+    },
+    {
+      "id": "q-alba",
+      "severity": "warning",
+      "question": "Подтвердить тариф, завтрак с собой, часовой пояс отмены и ранний выезд.",
+      "relatedIds": [
+        "stay-hotel"
+      ]
+    },
+    {
+      "id": "q-rail",
+      "severity": "warning",
+      "question": "Уточнить расписание и цены поездов, если выбран Сочи.",
+      "relatedIds": [
+        "route-sochi"
+      ]
+    },
+    {
+      "id": "q-tables",
+      "severity": "info",
+      "question": "Зарезервировать обед на 14 февраля после отдельного согласия.",
+      "relatedIds": [
+        "event-gata"
+      ]
+    }
+  ],
+  "tags": [
+    "Армения",
+    "Ереван",
+    "концерт",
+    "зима"
+  ],
+  "geo": {
+    "routeStatus": "missing",
+    "notes": "Координаты и дорожная геометрия требуют отдельной проверки."
+  }
+}

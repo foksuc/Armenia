@@ -12,3 +12,48 @@
 @media(max-width:760px){.meal-links{grid-column:2}}
 
 .hotel-panel .hotel-price-note{font-size:10px;color:#c4d0c7;margin:14px 0 0;line-height:1.5}
+
+/* Day schedules, winter alternatives and cost comparison */
+.day-body, .budget-layout > *, .day-head > div { min-width:0 }
+.schedule { list-style:none; padding:0; max-width:860px; margin:18px 0 }
+.schedule li { display:grid; grid-template-columns:106px 1fr; gap:14px; padding:11px 0; border-top:1px solid var(--line) }
+.schedule li>b { font-size:13px; font-variant-numeric:tabular-nums; color:#8b492b }
+.schedule p { margin:3px 0 0; font-size:14px }
+.day-body .day-tip { padding:12px 16px; border-left:3px solid #b96840; background:#ece7dc; max-width:860px; color:#36483f; font-size:14px }
+.day-mood { align-self:flex-start }
+.option { color:var(--ink); margin-top:20px; padding:16px 18px; background:#fffaf1; max-width:860px; text-align:left }
+.option summary { cursor:pointer; font-weight:800; font-size:15px }
+.option p { font-size:14px; line-height:1.75; margin:10px 0 0 }
+.day-links, .option { font-size:13px }
+.day-links>a, .option>p a, .option>a { font-weight:700; color:#81442a; text-decoration:underline; text-underline-offset:3px }
+.budget-choice { margin:20px 0 8px; font-weight:800 }
+.budget-card p { margin-top:16px; font-size:12px; color:#4f5c52 }
+.budget-row.pair { font-weight:700; border-top:1px solid var(--line) }
+.food-card p,.tour-content p,.breakfast-panel p,.hours-line { font-size:13px; color:#46584d }
+.food-index, .day-num { color:#8a4829 }
+.food-card h3, .day-head h3, .place-chips a, .meal-plan a { overflow-wrap:anywhere; white-space:normal }
+.food-card h3 { margin-top:26px }
+.budget-row { flex-wrap:wrap; gap:6px 12px }
+.budget-total { flex-wrap:wrap }
+@media (max-width:950px) { .day-head{flex-wrap:wrap;gap:4px} .budget-layout{grid-template-columns:1fr} }
+@media (max-width:600px) {
+  .schedule li {grid-template-columns:1fr;gap:3px}
+  .day {display:block}
+  .day-date {flex-direction:row;align-items:baseline;gap:9px;margin-bottom:12px}
+  .day-date strong {font-size:38px}
+  .day-num {display:none}
+  .day-mood {font-size:9px}
+  .day-body .day-tip,.option {padding:12px}
+  .meal-plan>div {grid-template-columns:52px minmax(0,1fr)}
+  .budget-toggle button {padding:12px;min-height:44px}
+  .budget-toggle {max-width:100%}
+  .place-chips a {font-size:12px;padding:10px 12px}
+}
+
+@media(max-width:900px){.section-heading{display:block}.section-aside{margin-top:20px;width:auto;max-width:480px}}
+@media(max-width:500px){
+ .section-heading h2,.budget-layout h2,.source-section h2{font-size:min(10.7vw,50px)}
+ .interlude-copy h2{font-size:min(11.9vw,54px)}
+ .hero h1{font-size:min(15.7vw,64px)}
+ .hotel-panel h3{font-size:min(12vw,52px)}
+}

@@ -64,18 +64,36 @@
     }
   });
 
-  const budgetButtons = document.querySelectorAll('[data-budget-route]');
-  budgetButtons.forEach(button => button.addEventListener('click', () => {
-    const sochi = button.dataset.budgetRoute === 'sochi';
-    budgetButtons.forEach(other => {
-      const active = other === button;
-      other.classList.toggle('active', active);
-      other.setAttribute('aria-pressed', String(active));
-    });
-    document.querySelector('#flight-total').textContent = sochi ? '≈ 21 654 ₽' : '≈ 25 319 ₽';
-    document.querySelector('#budget-total').textContent = sochi ? '≈ 57 200–62 200 ₽' : '≈ 60 900–65 900 ₽';
-    document.querySelector('#rail-note').hidden = !sochi;
-  }));
+  // Calculate in integer micro-roubles, round only displayed amounts.
+  const unit = 1000000, usd = 83445800, eur = 89378800, amd = 232731;
+  const rubles = (value, step = 1) =>
+    (Math.round(value / (step * unit)) * step).toLocaleString('ru-RU').replace(/\s/g,' ');
+  const range = value => '≈ ' + rubles(value, 100) + '–' + rubles(value + 5000 * unit, 100) + ' ₽';
+  const display = (id, value) => { document.getElementById(id).textContent = value; };
+  function renderBudget() {
+    const viaSochi = document.querySelector('[data-budget-route].active').dataset.budgetRoute === 'sochi';
+    const south = document.querySelector('[data-plan].active').dataset.plan === 'areni';
+    const flights = (viaSochi ? 249 : 293) * usd;
+    const tours = 23 * eur + 1800 * amd + (south ? 53 * eur + 1000 * amd : 0);
+    const base = flights + tours + 17289 * unit / 2 + 20000 * amd;
+    display('flight-total', '≈ ' + rubles(flights) + ' ₽');
+    display('tours-total', '≈ ' + rubles(tours) + ' ₽');
+    display('tours-label', south ? 'Два тура и три входа' : 'Гарни и два входа');
+    display('budget-total', range(base + 15000 * unit));
+    display('pair-total', '≈ ' + rubles(2 * (base + 15000 * unit),100) + '–' + rubles(2 * (base + 20000 * unit),100) + ' ₽');
+    document.getElementById('rail-note').hidden = !viaSochi;
+  }
+  document.querySelectorAll('.budget-toggle').forEach(group => {
+    const buttons = group.querySelectorAll('button');
+    buttons.forEach(button => button.addEventListener('click', () => {
+      buttons.forEach(other => {
+        other.classList.toggle('active', other === button);
+        other.setAttribute('aria-pressed', String(other === button));
+      });
+      renderBudget();
+    }));
+  });
+  renderBudget();
 
   if (window.gsap && window.ScrollTrigger && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     gsap.registerPlugin(ScrollTrigger);
